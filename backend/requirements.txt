@@ -1,0 +1,25 @@
+# Backend Framework
+fastapi==0.115.2
+uvicorn==0.30.6
+
+# Environment
+python-dotenv==1.0.1
+
+# Data & Utils
+pydantic==2.11.7
+numpy==2.3.2
+
+# LLM + Embeddings
+openai==1.106.1
+
+# Vector DB
+chromadb==1.0.20
+
+# Documents parsing
+pypdf==5.0.1
+python-docx==1.1.2
+
+# HTTP client
+httpx==0.28.1
+
+python-multipart==0.0.9

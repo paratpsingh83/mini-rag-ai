@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MINI RAG - AI Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- ✅ Markdown parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header -->
+      <header>
+        <h1>🤖MINI RAG - AI <span class="status-online"></span></h1>
+        <button id="toggle-theme">🌙</button>
+      </header>
+
+      <!-- Chat Area -->
+      <section id="chat-box">
+        <div class="message bot">
+          <div>Welcome to MINI RAG AI! 🚀 Ask me anything.</div>
+        </div>
+      </section>
+
+      <!-- Input Area -->
+      <footer>
+        <input
+          id="query-input"
+          type="text"
+          placeholder="Enter your query to the AI..."
+        />
+        <button id="send-btn" class="btn">SEND</button>
+        <button id="voice-btn" class="btn secondary">🎤</button>
+        <button id="clear-btn" class="btn secondary">🗑</button>
+      </footer>
+
+      <!-- Sidebar -->
+      <aside>
+        <div class="control-group">
+          <h2>⚙️ System Controls</h2>
+          <button id="refresh-btn" class="btn secondary">
+            🔄 Refresh Corpus
+          </button>
+          <div class="checkbox-container">
+            <input type="checkbox" id="boost" />
+            <label for="boost">Neural Boost Mode</label>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <h2>📜 Query History</h2>
+          <ul id="history-list"></ul>
+        </div>
+      </aside>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
