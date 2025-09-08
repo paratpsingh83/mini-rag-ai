@@ -1,0 +1,12 @@
+# Ignore environment files
+.env
+backend/.env
+
+# Ignore log files
+*.log
+
+# Ignore python cache
+__pycache__/
+
+# Ignore local data folder
+data/
